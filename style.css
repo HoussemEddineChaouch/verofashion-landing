@@ -133,3 +133,10 @@ footer {
   font-size: 0.68rem;
   opacity: 0.8;
 }
+.brand-logo {
+  display: block;
+  width: 290px;
+  height: auto;
+  margin: 0 auto 28px;
+  object-fit: contain;
+}
